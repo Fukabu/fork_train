@@ -1,7 +1,12 @@
 fun main() {
-    A()
+    Alpharius()
+    Exodus()
 }
 
-fun A() {
+fun Alpharius() {
     println("Hydra Dominatus")
+}
+
+fun Exodus(){
+    println("I'm not Alpharius")
 }
