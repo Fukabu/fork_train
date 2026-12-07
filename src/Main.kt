@@ -2,7 +2,7 @@ fun main() {
     Fungus()
     Alpharius()
     Exodus()
-    Sum(3, 4)
+    print(Sum(3, 4))
 }
 
 fun Alpharius() {
