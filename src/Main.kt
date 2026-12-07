@@ -5,3 +5,7 @@ fun main() {
 fun A() {
     println("Hydra Dominatus")
 }
+
+fun Fungus() {
+    println("WAAAAAAGH!")
+}
